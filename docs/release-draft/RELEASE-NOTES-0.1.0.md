@@ -18,4 +18,4 @@
   - 原生 AI 对话面板 9 条契约全部合规通过。
   - 装机验证：`release/xyb-community-fhl-workbench-0.1.0.tgz` 安装至 DSH Desktop profile 验证通过（`check-profile` 1/1 通过，`verify-desktop-load` exit 0 通过）。
 - 已知限制：V3 真机走查待人工；医学阈值全部【待核】（0 临床审核）；2025 版《86 个罕见病病种诊疗指南》第 26 篇官方 PDF 原件如实标注据官方通知页目录二次来源。
-- 发布动作（`git tag v0.1.0` + GitHub Release 附 tgz+sha256 + CHANGELOG 发版段）**未执行**，等维护者明确授权（M7 冻结）。
+- 发布状态：已执行 `git tag v0.1.0` 并在 GitHub Release 正式发布附带 `xyb-community-fhl-workbench-0.1.0.tgz`。

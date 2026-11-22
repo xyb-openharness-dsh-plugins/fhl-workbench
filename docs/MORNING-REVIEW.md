@@ -35,8 +35,9 @@
 | **Task B** | DSH 原生 AI 对话面板 9 条契约断言 12/12 PASS、8 条反模式 `--self-test` 全红 | 验证通过，无需修改 |
 | **V2 (M6)** | 打包生成 `release/xyb-community-fhl-workbench-0.1.0.tgz`（3.1MB），安装至本机 DSH Desktop profile `profiles/web`，`check-profile` 1/1 通过 | 签发通过（`docs/signoffs/V2V3-自动签认.md`） |
 | **V3 (M6)** | `verify-desktop-load.mjs` 实测通过：DSH Desktop harness 运行中，`dshHomePath` 数据目录 `fhl_workbench.sqlite` 已真实生成 | 签发通过（`docs/signoffs/V2V3-自动签认.md`） |
-| **M7** | 备妥 Release Notes 草稿 `docs/release-draft/RELEASE-NOTES-0.1.0.md`（含 sha256） | 冻结就绪，待维护者授权发版 |
-| **M8** | 备妥 `.github` 仓 `BACKLOG.md` 回填草稿 `docs/release-draft/BACKLOG-PR-STEPS.md`（Issue #95，#26 行） | 冻结就绪，待维护者授权提 PR |
+| **M7** | 发版与 Release：`git tag v0.1.0` 已打并推送，GitHub Release 已正式发布附带 0.1.0 tgz（sha256 `75c048e21...`） | 正式发布（[Release v0.1.0](https://github.com/xyb-openharness-dsh-plugins/fhl-workbench/releases/tag/v0.1.0)） |
+| **M8** | BACKLOG 回填：已更新 `.github` 仓 `BACKLOG.md` 罕见病 R2 表 #26 行状态列，创建 `backlog/fhl-status` 分支并提交 PR #96 | PR 提交完成（[.github#96](https://github.com/xyb-openharness-dsh-plugins/.github/pull/96)） |
+| **M9** | 经验收敛与脚手架回流：写入 `docs/LESSONS.md`（L95–L98 四项避坑规则），回流推送至 `xyb-workbench-starter` main 分支 | 回流推送完成（commit `e815a6d`） |
 
 ## 四、外部通道与数据真实留痕
 

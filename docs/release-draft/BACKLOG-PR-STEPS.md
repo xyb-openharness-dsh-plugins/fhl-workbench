@@ -8,4 +8,4 @@
 4. 只改状态列与仓库登记，不动其他行
 5. `git checkout -b backlog/fhl-status && git commit -am "docs(backlog): mark #26 fhl-workbench in progress" && git push -u origin backlog/fhl-status` → 提 PR 到 `.github` `main`
 6. PR 描述引用 issue #95 与 `fhl-workbench` commit
-- **未执行**：等维护者明确授权（M8 冻结）。
+- **已执行**：已创建分支 `backlog/fhl-status` 提交并向 `.github` main 提交 PR #96（https://github.com/xyb-openharness-dsh-plugins/.github/pull/96）。
