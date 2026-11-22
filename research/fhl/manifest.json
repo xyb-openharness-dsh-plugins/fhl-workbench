@@ -1,0 +1,54 @@
+{
+  "topic": "familial hemophagocytic lymphohistiocytosis",
+  "year": "2026",
+  "snapshotDate": "2026-11-22",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "家族性噬血细胞淋巴组织细胞增生症",
+      "note": "中文标准名"
+    },
+    {
+      "keyword": "噬血细胞综合征",
+      "note": "中文临床常见病名"
+    },
+    {
+      "keyword": "噬血细胞性淋巴组织细胞增多症",
+      "note": "中文规范别名"
+    },
+    {
+      "keyword": "Hemophagocytic lymphohistiocytosis",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "Familial hemophagocytic lymphohistiocytosis",
+      "note": "英文全称"
+    },
+    {
+      "keyword": "HLH",
+      "note": "英文规范首字母缩写"
+    },
+    {
+      "keyword": "Emapalumab",
+      "note": "针对 FHL 的关键靶向生物药名"
+    }
+  ],
+  "perSourceLimit": 200,
+  "recordCount": 241,
+  "dbCount": 241,
+  "sourceStatusRows": 42,
+  "relevantCount": 188,
+  "honesty": {
+    "offlineCorpora": "ChiCTR/CDE/CTV 离线语料仅胰腺癌覆盖；FHL 只依赖在线通道终态，见 source_statuses 表",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "1e3a58ea509768a82366f591a03d626f9835b39fa727d9df33ee6197e70090e8"
+    },
+    "fhl_trials_2026.sqlite": {
+      "sha256": "d99321336910c96248594468e41980ad41c1d1d77396eb52e76d648a2d04f98a"
+    }
+  }
+}

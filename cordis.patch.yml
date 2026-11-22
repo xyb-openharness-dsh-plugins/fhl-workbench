@@ -1,3 +1,5 @@
 - insert:
     - id: fhl-main
       name: "@xyb-community/fhl-workbench"
+      config:
+        root: !!js dshHomePath('fhl')
